@@ -1,12 +1,12 @@
-<div align="center">
+<h1 align="center">⛩️ fax-solo</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1ED760,100:7B2FBE&height=180&section=header&text=fax-solo&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Gamer%20%E2%80%A2%20Anime%20lover%20%E2%80%A2%20App%20builder&descAlignY=58&descSize=18" alt="fax-solo" />
+<p align="center">
+  <b>Mohamed Baalash</b> · 🎮 gamer · 📺 anime lover · 📱 app builder
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1ED760&center=true&vCenter=true&width=620&lines=TypeScript+%C2%B7+Kotlin+%C2%B7+Python;Anime+marathon+%E2%86%92+new+side+project;Offline-first%2C+always+%E2%9A%A1;GG+WP" alt="Typing SVG" />
-</a>
-
-</div>
+<p align="center">
+  <code>TypeScript</code> · <code>Kotlin</code> · <code>Python</code>
+</p>
 
 ## 🌸 About me
 
@@ -16,15 +16,13 @@
 - 📱 Mostly Android: React Native + TypeScript on one side, Kotlin + Jetpack Compose on the other.
 - 🧪 I take testing seriously - Sinc currently runs 949 tests, all green.
 
-```ts
-const fax = {
-  name: "Mohamed Baalash",
-  handle: "fax-solo",
-  class: "Gamer / Anime enjoyer / Developer",
-  currently: "building Sinc 🎧",
-  stack: ["TypeScript", "Kotlin", "Python"],
-  funFact: "watches anime → gets an idea → ships an app",
-} as const;
+```text
+fax-solo
+├── name      Mohamed Baalash
+├── role      gamer · anime enjoyer · developer
+├── building  Sinc 🎧
+├── stack     TypeScript · Kotlin · Python
+└── motto     offline-first, always ⚡
 ```
 
 ## 🚀 Featured projects
